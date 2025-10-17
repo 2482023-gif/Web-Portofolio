@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Me | Emarson's Digital Playground</title>
+    <link rel="icon" type="image/x-icon" href="/static/favicon.ico">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <style>
+        .timeline-item::before {
+            content: '';
+            position: absolute;
+            left: -38px;
+            top: 0;
+            width: 16px;
+            height: 16px;
+            border-radius: 50%;
+            background: #3B82F6;
+        }
+        .skill-bar {
+            height: 8px;
+            background-color: #374151;
+            border-radius: 4px;
+        }
+        .skill-progress {
+            height: 100%;
+            border-radius: 4px;
+            background: linear-gradient(90deg, #3B82F6, #10B981);
+        }
+    </style>
+</head>
+<body class="bg-gray-900 text-gray-100 min-h-screen flex flex-col">
+    <header class="bg-gray-800 shadow-lg">
+        <div class="container mx-auto px-4 py-6">
+            <nav class="flex justify-between items-center">
+                <div class="text-2xl font-bold text-primary">Emarson Irdy ⚽</div>
+                <div class="hidden md:flex space-x-8">
+                    <a href="index.html" class="nav-link text-gray-400 hover:text-white font-medium">Home</a>
+                    <a href="about.html" class="nav-link text-white font-medium">About</a>
+                    <a href="myHoliday.html" class="nav-link text-gray-400 hover:text-white font-medium">Holiday</a>
+                    <a href="registration.html" class="nav-link text-gray-400 hover:text-white font-medium">Contact</a>
+                </div>
+                <button class="md:hidden text-white">
+                    <i data-feather="menu"></i>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <main class="flex-grow container mx-auto px-4 py-12">
+        <section class="mb-16">
+            <div class="flex flex-col md:flex-row items-center gap-12">
+                <div class="md:w-1/3 flex justify-center">
+                    <img src="irdibin.jpg" alt="Emarson Irdy" class="rounded-full w-64 h-64 object-cover border-4 border-primary shadow-xl">
+                </div>
+                <div class="md:w-2/3">
+                    <h1 class="text-4xl font-bold mb-6">About <span class="text-primary">Emarson Irdy Bin</span></h1>
+                    <p class="text-lg text-gray-300 mb-6">
+                        I'm a passionate student at UNAI currently diving into the world of web programming (WEB1). While I'm enthusiastic about technology, my true love lies in football, where I aspire to become a professional player.
+                    </p>
+                    <div class="grid grid-cols-2 gap-4 mb-6">
+                        <div class="bg-gray-800 p-4 rounded-lg">
+                            <p class="text-gray-400">From:</p>
+                            <p class="font-medium">Indonesia</p>
+                        </div>
+                        <div class="bg-gray-800 p-4 rounded-lg">
+                            <p class="text-gray-400">Age:</p>
+                            <p class="font-medium">21</p>
+                        </div>
+                        <div class="bg-gray-800 p-4 rounded-lg">
+                            <p class="text-gray-400">Education:</p>
+                            <p class="font-medium">UNAI Student</p>
+                        </div>
+                        <div class="bg-gray-800 p-4 rounded-lg">
+                            <p class="text-gray-400">Passion:</p>
+                            <p class="font-medium">Football & Tech</p>
+                        </div>
+                    </div>
+                    <a href="registration.html" class="inline-block bg-primary hover:bg-blue-600 text-white px-6 py-3 rounded-lg font-medium transition duration-300">
+                        Get In Touch
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <section class="mb-16">
+            <h2 class="text-3xl font-bold mb-8 text-center">My Skills & Expertise</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <div>
+                    <h3 class="text-xl font-bold mb-4 flex items-center">
+                        <i data-feather="code" class="mr-2 text-primary"></i> Technical Skills
+                    </h3>
+                    <div class="space-y-4">
+                        <div>
+                            <div class="flex justify-between mb-1">
+                                <span>HTML/CSS</span>
+                                <span>75%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 75%"></div>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="flex justify-between mb-1">
+                                <span>JavaScript</span>
+                                <span>60%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 60%"></div>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="flex justify-between mb-1">
+                                <span>Web Design</span>
+                                <span>65%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 65%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div>
+                    <h3 class="text-xl font-bold mb-4 flex items-center">
+                        <i data-feather="award" class="mr-2 text-secondary"></i> Football Skills
+                    </h3>
+                    <div class="space-y-4">
+                        <div>
+                            <div class="flex justify-between mb-1">
+                                <span>Dribbling</span>
+                                <span>85%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 85%"></div>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="flex justify-between mb-1">
+                                <span>Passing</span>
+                                <span>80%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 80%"></div>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="flex justify-between mb-1">
+                                <span>Stamina</span>
+                                <span>90%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 90%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="mb-16">
+            <h2 class="text-3xl font-bold mb-8 text-center">My Journey</h2>
+            <div class="relative">
+                <div class="absolute left-8 top-0 h-full w-0.5 bg-gray-700 transform -translate-x-1/2"></div>
+                <div class="space-y-8 pl-16">
+                    <div class="relative timeline-item">
+                        <div class="bg-gray-800 p-6 rounded-xl shadow-lg">
+                            <div class="flex justify-between items-start mb-2">
+                                <h3 class="text-xl font-bold text-primary">Started Football Training</h3>
+                                <span class="bg-gray-700 text-xs px-2 py-1 rounded">2010</span>
+                            </div>
+                            <p class="text-gray-300">Began formal football training at local academy, discovering my passion for the sport.</p>
+                        </div>
+                    </div>
+                    <div class="relative timeline-item">
+                        <div class="bg-gray-800 p-6 rounded-xl shadow-lg">
+                            <div class="flex justify-between items-start mb-2">
+                                <h3 class="text-xl font-bold text-primary">High School Team Captain</h3>
+                                <span class="bg-gray-700 text-xs px-2 py-1 rounded">2016</span>
+                            </div>
+                            <p class="text-gray-300">Led my high school team to regional championships while maintaining academic excellence.</p>
+                        </div>
+                    </div>
+                    <div class="relative timeline-item">
+                        <div class="bg-gray-800 p-6 rounded-xl shadow-lg">
+                            <div class="flex justify-between items-start mb-2">
+                                <h3 class="text-xl font-bold text-primary">Enrolled at UNAI</h3>
+                                <span class="bg-gray-700 text-xs px-2 py-1 rounded">2020</span>
+                            </div>
+                            <p class="text-gray-300">Began university studies while continuing football training, exploring web programming as a secondary interest.</p>
+                        </div>
+                    </div>
+                    <div class="relative timeline-item">
+                        <div class="bg-gray-800 p-6 rounded-xl shadow-lg">
+                            <div class="flex justify-between items-start mb-2">
+                                <h3 class="text-xl font-bold text-primary">WEB1 Programming</h3>
+                                <span class="bg-gray-700 text-xs px-2 py-1 rounded">2023</span>
+                            </div>
+                            <p class="text-gray-300">Started learning web development, combining my passion for technology with my creative side.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-gray-800 py-8">
+        <div class="container mx-auto px-4 text-center">
+            <p class="text-gray-400">© 2023 Emarson's Digital Playground. All rights reserved.</p>
+            <div class="flex justify-center space-x-4 mt-4">
+                <a href="#" class="text-gray-400 hover:text-white">
+                    <i data-feather="instagram"></i>
+                </a>
+                <a href="#" class="text-gray-400 hover:text-white">
+                    <i data-feather="twitter"></i>
+                </a>
+                <a href="#" class="text-gray-400 hover:text-white">
+                    <i data-feather="linkedin"></i>
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        feather.replace();
+    </script>
+</body>
+</html>
